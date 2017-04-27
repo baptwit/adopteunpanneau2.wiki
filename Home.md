@@ -19,3 +19,4 @@ heroku keys:add
 
 heroku run rake db:setup
 heroku run rake db:migrate
+heroku run rake db:seed
