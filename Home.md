@@ -19,5 +19,3 @@ heroku keys:add
 
 heroku run rake db:setup
 heroku run rake db:migrate
-
-rack env et rails env dans heroku mettre development
