@@ -20,3 +20,6 @@ heroku keys:add
 heroku run rake db:setup
 heroku run rake db:migrate
 heroku run rake db:seed
+
+
+faire un rake tmp:cache:clear quand les assets ne fonctionnent pas
